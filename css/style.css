@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Kenia&display=swap');
+
 /* ==========================================================================
    СБРОС СТИЛЕЙ, ШРИФТЫ И ПАЛИТРА
    ========================================================================== */
@@ -17,7 +18,8 @@ html {
 }
 
 
-ul, ol {
+ul,
+ol {
     list-style: none;
 }
 
@@ -44,20 +46,23 @@ img {
     height: auto;
     display: block;
 }
+
 h2 {
     font-size: clamp(24px, 3.2vw, 36px);
     font-weight: 800;
     line-height: 1.2;
     text-transform: uppercase;
-    width: fit-content; 
+    width: fit-content;
     background: var(--gradient-accent);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 :root {
-    --font-main: 'Intel One Mono', monospace; /* Основой текст на страничке */
-    --font-banner: 'Kenia', sans-serif;   /* Для заголовка на банере */
+    --font-main: 'Intel One Mono', monospace;
+    /* Основой текст на страничке */
+    --font-banner: 'Kenia', sans-serif;
+    /* Для заголовка на банере */
 
     /* Палитра */
     --color-pink: #F90083;
@@ -104,7 +109,8 @@ header {
     display: flex;
     align-items: center;
     gap: clamp(8px, 1vw, 12px);
-    flex-shrink: 0; /* что б  не сжимался */
+    flex-shrink: 0;
+    /* что б  не сжимался */
 }
 
 .logo img {
@@ -129,7 +135,8 @@ header {
 .logo-subtitle {
     font-size: clamp(10px, 0.9vw, 11px);
     font-weight: 600;
-    color: var(--color-text); /*6B3040 */
+    color: var(--color-text);
+    /*6B3040 */
 }
 
 /* Навигация в одну строчку*/
@@ -142,12 +149,14 @@ nav ul {
 nav ul a {
     font-weight: 600;
     font-size: clamp(13px, 1.1vw, 15px);
-    color: var(--color-text); /*#6B3040 */
+    color: var(--color-text);
+    /*#6B3040 */
     white-space: nowrap;
 }
 
 nav ul a:hover {
-    color: var(--color-pink); /*#F90083 */
+    color: var(--color-pink);
+    /*#F90083 */
     opacity: 1;
 }
 
@@ -165,7 +174,8 @@ nav ul a:hover {
     gap: 8px;
     font-weight: 600;
     font-size: clamp(13px, 1.1vw, 15px);
-    color: var(--color-text); /* #6B3040 */
+    color: var(--color-text);
+    /* #6B3040 */
     white-space: nowrap;
 }
 
@@ -194,7 +204,8 @@ nav ul a:hover {
     display: block;
     width: 100%;
     height: 2px;
-    background-color: var(--color-pink); /* #F90083 */
+    background-color: var(--color-pink);
+    /* #F90083 */
     border-radius: 2px;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
@@ -230,7 +241,8 @@ nav ul a:hover {
     width: 100%;
     max-width: 390px;
     height: 100%;
-    background-color: var(--color-bg-light); /* #FEFEFE */
+    background-color: var(--color-bg-light);
+    /* #FEFEFE */
     padding: clamp(20px, 3vw, 28px) clamp(20px, 3vw, 32px);
     display: flex;
     flex-direction: column;
@@ -258,7 +270,8 @@ nav ul a:hover {
     border-radius: 50%;
     border: 1.5px solid rgba(107, 48, 64, 0.2);
     background-color: var(--color-bg-light);
-    color: var(--color-text); /* #6B3040 */
+    color: var(--color-text);
+    /* #6B3040 */
     font-size: 24px;
     line-height: 1;
     display: flex;
@@ -295,11 +308,12 @@ nav ul a:hover {
     justify-content: space-between;
     gap: 13px;
     padding: 10px 14px;
-    margin: 0 -14px; 
+    margin: 0 -14px;
     border-radius: var(--border-radius-sm);
     font-size: clamp(20px, 2.2vw, 24px);
     font-weight: 700;
-    color: var(--color-text); /* #6B3040 */
+    color: var(--color-text);
+    /* #6B3040 */
     background-color: transparent;
     transition: background-color 0.25s ease, color 0.25s ease;
 }
@@ -310,7 +324,8 @@ nav ul a:hover {
 }
 
 .side-menu-links a .arrow {
-    color: var(--color-pink); /* #F90083 */
+    color: var(--color-pink);
+    /* #F90083 */
     font-size: 24px;
     line-height: 1;
     transition: color 0.25s ease;
@@ -318,8 +333,9 @@ nav ul a:hover {
 
 /* При наведении: появляется нежно-розовый фон за надписью и меняется цвет текста */
 .side-menu-links a:hover {
-    background-color: rgba(249, 0, 131, 0.1); 
-    color: var(--color-pink); /* #F90083 */
+    background-color: rgba(249, 0, 131, 0.1);
+    color: var(--color-pink);
+    /* #F90083 */
     opacity: 1;
 }
 
@@ -332,7 +348,8 @@ nav ul a:hover {
     font-size: clamp(18px, 2vw, 20px);
     font-weight: 800;
     line-height: 1.25;
-    color: var(--color-pink); /* #F90083 */
+    color: var(--color-pink);
+    /* #F90083 */
     margin-bottom: 18px;
     text-transform: uppercase;
 }
@@ -366,7 +383,8 @@ nav ul a:hover {
 .side-menu-footer a {
     font-size: 14px;
     font-weight: 600;
-    color: var(--color-crimson); /* #BC1B28 */
+    color: var(--color-crimson);
+    /* #BC1B28 */
 }
 
 .side-menu-footer a:hover {
@@ -380,10 +398,10 @@ nav ul a:hover {
    ========================================================================== */
 
 .hero {
-    background-image: url('../img/Banner.svg'); 
+    background-image: url('../img/Banner.svg');
     background-position: center bottom;
     background-repeat: no-repeat;
-    background-size: cover; 
+    background-size: cover;
     min-height: 700px;
     width: 100%;
     padding: clamp(70px, 10vw, 140px) var(--page-gutter) clamp(24px, 4vw, 50px);
@@ -404,9 +422,9 @@ nav ul a:hover {
 
 /* Главный заголовок баннера  */
 .hero h1 {
-    font-family: var(--font-banner); 
+    font-family: var(--font-banner);
     font-size: clamp(32px, 5.2vw, 68px);
-    font-weight: 400; 
+    font-weight: 400;
     line-height: 1.15;
     letter-spacing: 1.5px;
     margin-bottom: clamp(20px, 3vw, 36px);
@@ -415,8 +433,10 @@ nav ul a:hover {
 
 /* кнопка «Присоединиться к команде» */
 .hero-btn {
-    background-color: var(--color-bg-light); /* #FEFEFE */
-    color: var(--color-pink); /*  #F90083 */
+    background-color: var(--color-bg-light);
+    /* #FEFEFE */
+    color: var(--color-pink);
+    /*  #F90083 */
     width: 100%;
     max-width: 688px;
     height: clamp(54px, 6vw, 74px);
@@ -435,7 +455,8 @@ nav ul a:hover {
 .hero-btn:hover {
     transform: translateY(-3px);
     box-shadow: 0 12px 30px rgba(107, 48, 64, 0.22);
-    color: var(--color-crimson); /* #BC1B28 */
+    color: var(--color-crimson);
+    /* #BC1B28 */
     opacity: 1;
 }
 
@@ -458,6 +479,7 @@ nav ul a:hover {
     grid-column: 1 / -1;
     text-transform: uppercase;
 }
+
 .intro-col {
     display: flex;
     flex-direction: column;
@@ -468,16 +490,19 @@ nav ul a:hover {
 .intro-col p {
     font-size: clamp(14px, 1.2vw, 16px);
     line-height: 1.6;
-    color: var(--color-text); /*#6B3040 */
+    color: var(--color-text);
+    /*#6B3040 */
     margin-bottom: 24px;
-    flex-grow: 1; 
+    flex-grow: 1;
 }
 
 /* Белые кнопки  */
 .intro-btn {
     display: inline-block;
-    background-color: var(--color-bg-light); /* #FEFEFE */
-    color: var(--color-text); /* #6B3040 */
+    background-color: var(--color-bg-light);
+    /* #FEFEFE */
+    color: var(--color-text);
+    /* #6B3040 */
     border: 1.5px solid rgba(107, 48, 64, 0.25);
     padding: 14px 30px;
     border-radius: var(--border-radius-sm);
@@ -491,6 +516,7 @@ nav ul a:hover {
     transform: translateY(-2px);
     opacity: 1;
 }
+
 .intro {
     padding: var(--section-space) var(--page-gutter) calc(var(--section-space) * 0.7);
     max-width: var(--content-width);
@@ -501,6 +527,7 @@ nav ul a:hover {
     column-gap: clamp(24px, 5vw, 60px);
     row-gap: clamp(20px, 3vw, 32px);
 }
+
 .intro-ball-decor {
     position: absolute;
     right: -40px;
@@ -511,6 +538,7 @@ nav ul a:hover {
     pointer-events: none;
     z-index: 1;
 }
+
 .intro h2,
 .intro-col {
     position: relative;
@@ -525,15 +553,17 @@ nav ul a:hover {
     max-width: var(--content-width);
     margin: 0 auto;
 }
+
 .sections h2 {
     margin-bottom: 12px;
     text-transform: uppercase;
 }
 
-.sections > p {
+.sections>p {
     max-width: 700px;
     font-size: clamp(14px, 1.2vw, 16px);
-    color: var(--color-text); /* #6B3040 */
+    color: var(--color-text);
+    /* #6B3040 */
     line-height: 1.5;
     margin-bottom: 20px;
 }
@@ -546,11 +576,13 @@ nav ul a:hover {
     margin-bottom: 16px;
 }
 
-.prev-btn, .next-btn {
+.prev-btn,
+.next-btn {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: var(--color-bg-light); /* #FEFEFE */
+    background: var(--color-bg-light);
+    /* #FEFEFE */
     border: 1.5px solid rgba(107, 48, 64, 0.2);
     display: flex;
     align-items: center;
@@ -558,7 +590,8 @@ nav ul a:hover {
     transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
-.prev-btn::before, .next-btn::before {
+.prev-btn::before,
+.next-btn::before {
     content: '';
     width: 9px;
     height: 9px;
@@ -577,12 +610,14 @@ nav ul a:hover {
     margin-right: 3px;
 }
 
-.prev-btn:hover, .next-btn:hover {
+.prev-btn:hover,
+.next-btn:hover {
     background: var(--color-pink);
     border-color: var(--color-pink);
 }
 
-.prev-btn:hover::before, .next-btn:hover::before {
+.prev-btn:hover::before,
+.next-btn:hover::before {
     border-color: #ebe9e9;
 }
 
@@ -614,13 +649,16 @@ nav ul a:hover {
     flex-direction: column;
     align-items: flex-start;
     position: relative;
-    overflow: visible; /* иконки могут выходить за края карточки */
+    overflow: visible;
+    /* иконки могут выходить за края карточки */
     transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
+
 .section-card:hover {
     border-color: rgba(249, 0, 131, 0.35);
     box-shadow: 0 10px 30px rgba(249, 0, 131, 0.08);
 }
+
 .section-card img {
     width: 185px;
     height: 185px;
@@ -675,6 +713,7 @@ nav ul a:hover {
     justify-content: space-between;
     gap: clamp(32px, 5vw, 60px);
 }
+
 /* Левая текстовая колонка */
 .achievements-content {
     flex: 1 1 340px;
@@ -690,7 +729,8 @@ nav ul a:hover {
 .achievements p {
     font-size: clamp(14px, 1.2vw, 16px);
     line-height: 1.6;
-    color: var(--color-text); /*  #6B3040 */
+    color: var(--color-text);
+    /*  #6B3040 */
     margin-bottom: 30px;
 }
 
@@ -705,6 +745,7 @@ nav ul a:hover {
     font-size: clamp(14px, 1.1vw, 15px);
     transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
+
 .achievements .open-modal-btn:hover {
     border-color: var(--color-pink);
     color: var(--color-pink);
@@ -742,12 +783,13 @@ nav ul a:hover {
 .achievements-images img:last-child {
     position: absolute;
     right: 0;
-    top:20%;
+    top: 20%;
     width: 54%;
     height: auto;
     object-fit: contain;
     z-index: 1;
 }
+
 /* ==========================================================================
   СТИЛИ ДЛЯ СЕКЦИИ «РАСПИСАНИЕ» 
    ========================================================================== */
@@ -758,6 +800,18 @@ nav ul a:hover {
     position: relative;
 }
 
+.schedule-bg {
+    position: absolute;
+    right: 0;
+    top: 150px;
+    width: 100%;
+    pointer-events: none;
+    z-index: -1;
+    width: 65vw;
+    max-width: 500px;
+}
+
+
 /* Розовый заголовок */
 .schedule h2 {
     margin-bottom: 14px;
@@ -765,7 +819,7 @@ nav ul a:hover {
 }
 
 /* Подзаголовок */
-.schedule > p {
+.schedule>p {
     max-width: 720px;
     font-size: clamp(14px, 1.2vw, 16px);
     line-height: 1.6;
@@ -851,6 +905,7 @@ nav ul a:hover {
     align-items: flex-start;
     gap: clamp(32px, 5vw, 60px);
 }
+
 /* Левая колонка */
 .join-info {
     flex: 1 1 340px;
@@ -865,13 +920,13 @@ nav ul a:hover {
 .join-info p {
     font-size: clamp(14px, 1.2vw, 16px);
     line-height: 1.6;
-    color: var(--color-text); /* #6B3040 */
+    color: var(--color-text);
     margin-bottom: 28px;
 }
 
 .join-sections-btn {
     display: inline-block;
-    background: var(--color-bg-light); /* #FEFEFE */
+    background: var(--color-bg-light);
     color: var(--color-text);
     border: 1.5px solid rgba(107, 48, 64, 0.25);
     padding: 14px 30px;
@@ -896,12 +951,13 @@ nav ul a:hover {
 .join-form-wrapper {
     flex: 1 1 340px;
     max-width: 594px;
-    background-color: var(--color-bg-light); /* #FEFEFE */
+    background-color: var(--color-bg-light);
+    /* #FEFEFE */
     padding: clamp(24px, 4vw, 40px);
-    border-radius: var(--border-radius-lg); 
+    border-radius: var(--border-radius-lg);
     box-shadow: var(--shadow-soft);
     border: 1px solid rgba(107, 48, 64, 0.08);
-    margin-top: clamp(0px, 3vw, 40px); 
+    margin-top: clamp(0px, 3vw, 40px);
 }
 
 
@@ -952,7 +1008,7 @@ nav ul a:hover {
     width: 100%;
     height: 54px;
     margin: 8px 0 18px;
-    background: var(--gradient-accent); 
+    background: var(--gradient-accent);
     color: #ffffff;
     border-radius: var(--border-radius-lg);
     font-weight: 700;
@@ -1015,7 +1071,7 @@ nav ul a:hover {
 
 /* ==========================================================================
   СТИЛИ ДЛЯ ПОДВАЛА САЙТА 
-========================================================================== */ 
+========================================================================== */
 
 footer {
     position: relative;
@@ -1028,7 +1084,7 @@ footer {
     position: absolute;
     inset: auto auto 0 50%;
     transform: translateX(-50%);
-    width: 100%;
+    width: auto;
     min-width: 1440px;
     z-index: 1;
     pointer-events: none;
@@ -1041,6 +1097,7 @@ footer {
     z-index: 2;
 }
 
+/* Верхний заголовок по центру */
 .footer-header {
     text-align: center;
     max-width: 780px;
@@ -1059,23 +1116,15 @@ footer {
     line-height: 1.5;
 }
 
-.footer-middle,
-.footer-bottom {
+/* Средняя часть: контакты, бегун и соцсети */
+.footer-middle {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: center;
-}
-
-.footer-middle {
+    align-items: flex-start;
+    /* Контакты и соцсети стоят ровно на одном уровне */
     gap: clamp(24px, 4vw, 40px);
     margin-bottom: 30px;
-}
-
-.footer-bottom {
-    gap: 16px;
-    padding-top: 20px;
-    font-size: 13px;
 }
 
 .footer-col h4 {
@@ -1087,9 +1136,9 @@ footer {
     text-transform: uppercase;
 }
 
-
-.footer-socials h4 { color: var(--color-crimson); }
-.footer-socials { min-width: 140px; }
+.footer-socials {
+    min-width: 140px;
+}
 
 .footer-col ul {
     display: flex;
@@ -1099,8 +1148,14 @@ footer {
     font-weight: 700;
 }
 
-.footer-col a { color: inherit; }
-.footer-col a:hover { color: var(--color-pink); opacity: 1; }
+.footer-col a {
+    color: inherit;
+    transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+    color: var(--color-pink);
+}
 
 .footer-contacts a,
 .contact-address {
@@ -1115,8 +1170,26 @@ footer {
     flex-shrink: 0;
 }
 
+/* Силуэт бегуна */
+.footer-runner {
+    align-self: center;
+}
+
 .footer-runner img {
+    display: block;
     width: clamp(220px, 28vw, 355px);
+    height: auto;
+}
+
+/* Нижняя полоса с копирайтом */
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+    font-size: 13px;
 }
 
 .footer-legal {
@@ -1143,10 +1216,12 @@ footer {
     pointer-events: none;
     transition: opacity 0.3s ease;
 }
+
 .modal.is-open {
     opacity: 1;
     pointer-events: auto;
 }
+
 .modal-content {
     background: linear-gradient(180deg, #FFF7F9 0%, #FFEFF3 100%);
     width: 100%;
@@ -1173,6 +1248,7 @@ footer {
     align-items: center;
     margin-bottom: 24px;
 }
+
 .modal-header img {
     height: clamp(32px, 3.5vw, 42px);
     width: auto;
@@ -1199,6 +1275,7 @@ footer {
     border-color: var(--color-pink);
     color: #ffffff;
 }
+
 .modal-content h2 {
     background: none;
     -webkit-text-fill-color: initial;
@@ -1258,11 +1335,13 @@ footer {
     margin: 0 auto;
     padding: 0 clamp(20px, 4vw, 40px);
 }
+
 .modal-photo {
     width: 100%;
     border-radius: 16px;
     box-shadow: var(--shadow-soft);
 }
+
 .modal-decor-icon {
     position: absolute;
     right: 10px;
@@ -1272,5 +1351,3 @@ footer {
     object-fit: contain;
     pointer-events: none;
 }
-
-

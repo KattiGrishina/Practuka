@@ -49,4 +49,75 @@
     .header-phone span {
         display: none;
     }
+        footer {
+        padding: 40px 20px 36px;
+    }
+
+    /* Скрывае. волну, бегуна, заголовок «КОНТАКТЫ» и блок «СОЦСЕТИ» */
+    .footer-wave-bg,
+    .footer-runner,
+    .footer-contacts h4,
+    .footer-socials {
+        display: none;
+    }
+
+    .footer-header {
+        margin-bottom: 28px;
+    }
+
+    .footer-middle {
+        display: block;
+        margin-bottom: 32px;
+    }
+
+    .footer-contacts {
+        width: 100%;
+    }
+
+    .footer-contacts ul {
+        gap: 14px;
+        width: 100%;
+    }
+
+    .footer-contacts a {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        padding: 14px 20px;
+        background-color: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(235, 160, 195, 0.55);
+        border-radius: 50px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .contact-icon {
+        width: 20px;
+        height: 20px;
+        margin-right: 4px;
+    }
+
+    /* Нижний блок */
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 0;
+        gap: 24px;
+    }
+
+    .footer-legal {
+        order: 1; /* Ссылки над копирайтом */
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        font-weight: 600;
+    }
+
+    .footer-bottom p {
+        order: 2; /* Копирайт уходит... в низ */
+        font-size: 12px;
+        opacity: 0.85;
+    }
+    
 }
